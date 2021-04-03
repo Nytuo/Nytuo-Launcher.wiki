@@ -1,16 +1,16 @@
 ![](https://www.nytuo.yo.fr/images/LogoLauncher.png)
 
-Description :
+# Description :
 Le Nytuo Launcher est un lanceur pour les jeux de Nytuo. Il est fait maison. Il permet de télécharger, mettre à jour, lancer et supprimer les jeux de Nytuo.
 Le Nytuo Launcher apporte des fonctionnalités comme les succès (achievements, pour les jeux supportés), raccourcies sur le bureau (windows uniquement), réparation, et plus...
 Le Nytuo Launcher est en développement actif, cela veut dire qu'il subit beaucoup de modifications et de nouvelles fonctionnalités sont apportés à chaque mise à jour (pas vraiment à chaque mise à jour mais régulièrement).
 
-Informations :
-Plateformes : Windows(x64), linux(x64)
-Languages : Français, Anglais et Espagnol
-Nécessite la connexion ou la création à un compte Nytuo (Gratuit)
+# Informations :
+* Plateformes : Windows(x64), linux(x64)
+* Languages : Français, Anglais et Espagnol
+* Nécessite la connexion ou la création à un compte Nytuo (Gratuit)
 
-Fonctionnalités :
+# Fonctionnalités :
 * Téléchargements des jeux.
 * Mise à jour des jeux
 * Lancement des jeux
